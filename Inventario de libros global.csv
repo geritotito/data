@@ -1,0 +1,471 @@
+CODIGO,IDIOMA,NOMBRE DE LIBRO,CATEGORIA,NIVEL,COPIA,ORIGINAL
+ALSTA1-O001,Alemán,Studio d. Deutsch als fremdsprache,Libro del alumno,A1,,1
+ALSTA2-C002,Alemán,Studio d. Deutsch als fremdsprache,Libro del alumno,A2,1,
+ALSPA1+-O001,Alemán,Sprachnivean Begegnungen,Libro de respuesta,A1+,,1
+ALSPA1+-O002,Alemán,Sprachnivean Begegnungen,Libro de respuesta,A1+,,1
+ALSPA1+-O003,Alemán,Sprachnivean Begegnungen,Libro de respuesta,A1+,,1
+ALSPA1+-O004,Alemán,Sprachnivean Begegnungen,Libro de respuesta,A1+,,1
+ALSPA1+-O005,Alemán,Sprachnivean Begegnungen,Libro de respuesta,A1+,,1
+ALSPA1+-O006,Alemán,Sprachnivean Begegnungen,Libro de respuesta,A1+,,1
+ALSPA1+-O007,Alemán,Sprachnivean Begegnungen,Libro de respuesta,A1+,,1
+ALSPA1+-O008,Alemán,Sprachnivean Begegnungen,Libro de respuesta,A1+,,1
+ALSPA1+-O001,Alemán,Sprachniveau Begegnungen ,Glosario ,A1+,,1
+ALSPA1+-C002,Alemán,Sprachniveau Begegnungen ,Libro de trabajo,A1+,1,
+ALSPA2+-O003,Alemán,Sprachniveau Begegnungen ,Glosario ,A2+,,1
+ALSPA2+-O004,Alemán,Sprachniveau Begegnungen ,Libro de respuestas,A2+,,1
+ALSPA2+-O005,Alemán,Sprachniveau Begegnungen ,Libro de trabajo,A2+,,1
+ALSPA2+-C006,Alemán,Sprachniveau Begegnungen ,Libro de trabajo,A2+,1,
+ALSPA2+-C007,Alemán,Sprachniveau Begegnungen ,Libro de trabajo,A2+,1,
+ALSPB1+-O008,Alemán,Sprachniveau Begegnungen ,Glosario ,B1+,,1
+ALSPB1+-C009,Alemán,Sprachniveau Begegnungen ,Glosario ,B1+,1,
+ALSPB1+-C010,Alemán,Sprachniveau Begegnungen ,Glosario ,B1+,1,
+ALSPB1+-O011,Alemán,Sprachniveau Begegnungen ,Libro de respuesta,B1+,,1
+ALSPB1+-O012,Alemán,Sprachniveau Begegnungen ,Libro de respuesta,B1+,,1
+ALSPB1+-O013,Alemán,Sprachniveau Begegnungen ,Libro de trabajo,B1+,,1
+ALSPB1+-C014,Alemán,Sprachniveau Begegnungen ,Libro de trabajo,B1+,1,
+ALSPB1+-C015,Alemán,Sprachniveau Begegnungen ,Libro de trabajo,B1+,1,
+ALSPB2+-O001,Alemán,Sprachniveau Erkundungen  ,Libro de respuestas,B2+,,1
+ALSPB2+-O002,Alemán,Sprachniveau Erkundungen  ,Libro de respuestas,B2+,,1
+ALSPB2+-O003,Alemán,Sprachniveau Erkundungen  ,Libro de trabajo,B2+,,1
+ALSPC1-C004,Alemán,Sprachniveau Erkundungen  ,Libro de respuestas,C1,1,
+ALSPC1-C005,Alemán,Sprachniveau Erkundungen  ,Libro de respuestas,C1,1,
+ALSPC1-C006,Alemán,Sprachniveau Erkundungen  ,Libro de respuestas,C1,1,
+ALSPC1-C007,Alemán,Sprachniveau Erkundungen  ,Libro de trabajo,C1,1,1
+ALSPC2-O008,Alemán,Sprachniveau Erkundungen  ,Libro de trabajo,C2,,1
+ALTAA1-O001,Alemán,Tamburin Deutsch fur kinder,Manual de maestro,A1,,1
+ALTAA2-C002,Alemán,Tamburin Deutsch fur kinder,GEN,A2,1,
+ALPOA1/B2-C001,Alemán,PONS Grammatik kurz & bundig,Gramatica,A1/B2,1,
+ALTHA2-C001,Alemán,Themen aktuell ,Glosario ,A2,1,
+ALTHA2-C002,Alemán,Themen aktuell ,Glosario ,A2,1,
+ALZIB2-O001,Alemán,Ziel kursbuch hueber,Libro del curso,B2,,1
+ALLEA1-C001,Alemán,Lehrwerk Fur Kinder und Jugendliche (Das neue Deutschmobil),Libro de conferencias con audio,A1,1,
+ALLEA1-C002,Alemán,Lehrwerk Fur Kinder und Jugendliche (Das neue Deutschmobil),Libro de conferencias con audio,A1,1,
+ALLEA1-C003,Alemán,Lehrwerk Fur Kinder und Jugendliche (Das neue Deutschmobil),Libro de trabajo,A1,1,
+ALLEA1-C004,Alemán,Lehrwerk Fur Kinder und Jugendliche (Das neue Deutschmobil),Libro de trabajo,A1,1,
+ALLEA1-C005,Alemán,Lehrwerk Fur Kinder und Jugendliche (Das neue Deutschmobil),Libro del maestro,A1,1,
+ALLEA1-C006,Alemán,Lehrwerk Fur Kinder und Jugendliche (Das neue Deutschmobil),Libro del maestro,A1,1,
+ALDEXX-C001,Alemán,Deutsch 2. klasse,Libro del alumno,XX,1,
+ALTAB1-C001,Alemán,Tamburin (Deutsch fur kinder),GEN,B1,1,
+ALTAB1-C002,Alemán,Tamburin (Deutsch fur kinder),GEN,B1,1,
+ALTAB1-C003,Alemán,Tamburin (Deutsch fur kinder),Libro de trabajo,B1,1,
+ALTAB1-C004,Alemán,Tamburin (Deutsch fur kinder),Libro de trabajo,B1,1,
+AL12XX-C001,Alemán,12 textos para elegir,Practicar,XX,1,
+ESAUA1-C001,Español,Aula latina ,Libro de estudiante,A1,1,
+ESAUA1-O002,Español,Aula latina ,Libro de estudiante,A1,,1
+ESAUA1-O003,Español,Aula latina ,Libro de estudiante,A1,,1
+ESAUA1-O004,Español,Aula latina ,Libro de estudiante,A1,,1
+ESAUA1-C005,Español,Aula latina ,Guia profesor ,A1,1,
+ESAUA1-C006,Español,Aula latina ,Guia profesor ,A1,1,
+ESAUA1-C007,Español,Aula latina ,Guia profesor ,A1,1,
+ESAUA2-O008,Español,Aula latina ,Libro de estudiante,A2,,1
+ESAUA2-C009,Español,Aula latina ,Libro de estudiante,A2,1,
+ESAUA2-C010,Español,Aula latina ,Guia profesor ,A2,1,
+ESAUA2-C011,Español,Aula latina ,Guia profesor ,A2,1,
+ESAUA2-O012,Español,Aula latina ,Guia profesor ,A2,,1
+ESAUB1-C013,Español,Aula latina ,Guia profesor ,B1,1,
+ESAUB1-C014,Español,Aula latina ,Guia profesor ,B1,1,
+ESAUB1-O015,Español,Aula latina ,Libro de estudiante,B1,,1
+ESAUB2-O001,Español,Aula Internacional,Libro estudiante,B2,,1
+ESAUB2-O002,Español,Aula Internacional,Libro estudiante,B2,,1
+ESIMB1-O001,Español,Imagina,Guia profesor ,B1,,1
+ESIMB1-O002,Español,Imagina,Guia profesor ,B1,,1
+ESIMXX-O001,Español,Imagina (Ancillary Sampler),Libro estudiante,XX,,1
+ESIMB1-O001,Español,Imagina (Student activities manual),Libro estudiante,B1,,1
+ESIMB1-O001,Español,Imagina (Answer key),Actividades y respuestas,B1,,1
+ESIMB1-O001,Español,Imagina/sueña (Answer key) 2da edición,Actividades y respuestas,B1,,1
+ESENA1-O001,Español,En accion,Guia profesor ,A1,,1
+ESENA1-O002,Español,En accion,Libro de estudiante,A1,,1
+ESLAB1+ / B2-O001,Español,Latitud 0º ,Libro de estudiante,B1+ / B2,,1
+ESLAB1+ / B2-O002,Español,Latitud 0º ,Libro de estudiante,B1+ / B2,,1
+ESDEA1-C001,Español,Dele ,Preparacion Diploma,A1,1,
+ESDEA2-O002,Español,Dele ,Preparacion Diploma,A2,,1
+ESDEA2-C001,Español,Dele (Claves),Preparacion Diploma ,A2,1,
+ESDEC1-C003,Español,Dele ,Preparacion diploma  claves (copias),C1,1,
+ESGRA1-C001,Español,Gramatica ,Gramatica,A1,1,
+ESGRA1-C002,Español,Gramatica ,Gramatica,A1,1,
+ESGRC1-O003,Español,Gramatica ,Gramatica,C1,,1
+ESGRA1-C004,Español,Gramatica ,Reglas y ejercicios,A1,1,
+ESDOXX-O001,Español,Dos mundos,Textbook,XX,,1
+ESMAXX-O001,Español,Manual de ortografia,Gramatica,XX,,1
+ESDIXX-O001,Español,Diccionario Porrua,Gramatica,XX,,1
+ESHAXX-O001,Español,Hablando de negocios,Libro de estudiante,XX,,1
+ESCUXX-O001,Español,Cultura y negocios,Libro de estudiante,XX,,1
+ESEXB2-O001,Español,Expertos,Libro de estudiante,B2,,1
+ESEMC1-C001,Español,Empresa siglo XXI,Libro de estudiante,C1,1,
+ESELC1-O001,Español,El ventilador,Libro de estudiante,C1,,1
+ESESA1-C001,Español,Español en marcha ,Libro de estudiante,A1,1,
+ESESA1-O002,Español,Español en marcha ,Libro de estudiante,A1,,1
+ESESA1-O003,Español,Español en marcha ,Libro de estudiante,A1,,1
+ESESA1-C004,Español,Español en marcha ,Guia profesor ,A1,1,
+ESESA1-C005,Español,Español en marcha ,Guia profesor ,A1,1,
+ESESA2-C006,Español,Español en marcha ,Libro de estudiante,A2,1,
+ESESA2-C007,Español,Español en marcha ,Libro de estudiante,A2,1,
+ESESA2-O008,Español,Español en marcha ,Libro de estudiante,A2,,1
+ESESA2-C009,Español,Español en marcha ,Guia profesor ,A2,1,
+ESESA2-C010,Español,Español en marcha ,Guia profesor ,A2,1,
+ESESA2-C011,Español,Español en marcha ,Guia profesor ,A2,1,
+ESESB1-C012,Español,Español en marcha ,Guia profesor ,B1,1,
+ESESB1-C013,Español,Español en marcha ,Guia profesor ,B1,1,
+ESESB1-C014,Español,Español en marcha ,Libro de estudiante,B1,1,
+ESESB1-O015,Español,Español en marcha ,Libro de estudiante,B1,,1
+ESDEB1-C001,Español,DELE B1 inicial  (Preparacion/diploma de español) ,Preparacion/diploma (pasta original),B1,1,
+ESDEB1-C002,Español,DELE B1 inicial  (Preparacion/diploma de español) ,Preparacion/diploma (pasta original),B1,1,
+ESDEB2-C001,Español,DELE B2  (Preparacion/diploma de español) ,Preparacion/diploma (pasta original),B2,1,
+ESDEB2-C002,Español,DELE B2  (Preparacion/diploma de español) ,Preparacion/diploma (pasta original),B2,1,
+ESDEC1-C001,Español,DELE C1l  (Preparacion/diploma de español) ,Preparacion/diploma (pasta original),C1,1,
+ESSUA1-C001,Español,Superdrago 1 Cuaderno de actividades,Libro de estudiante,A1,1,
+ESSUA1-C001,Español,Superdrago 1Libro del alumno,Libro de estudiante,A1,1,
+ESDEB1-C001,Español,DELE Intermedio B1 (Preparacion/diploma de español),"Preparacion/claves, transcriciones y soluciones comentadas",B1,1,
+ESDEB1-C002,Español,DELE Intermedio B1 (Preparacion/diploma de español),"Preparacion/claves, transcriciones y soluciones comentadas",B1,1,
+ESDEB2-C001,Español,DELE Intermedio B2  (Preparacion/diploma de español),"Preparacion/claves, transcriciones y soluciones comentadas",B2,1,
+ESDEB2-C002,Español,DELE Intermedio B2  (Preparacion/diploma de español),"Preparacion/claves, transcriciones y soluciones comentadas",B2,1,
+ESDEC1-C001,Español,DELE Intermedio C1  (Preparacion/diploma de español),"Preparacion/claves, transcriciones y soluciones comentadas",C1,1,
+ESALB2/C1-C001,Español,Al dia (Curso de español para los negocios),Libro del alumno,B2/C1,1,
+ESEMB2/C1-C001,Español,Empresa Siglo XXI (El español en el ambito profesional),Libro de negocios,B2/C1,1,
+ESGRA1-C001,Español,Gramatica básica del estudiante de español,Gramatica,A1,1,
+ESOBA2-C001,Español,Objetivo DELE A2 prerparacion para el DELE,Preparacion,A2,1,
+FRÉDB2-O001,Francés,Édito Méthode de francais,Libro de alumno,B2,,1
+FRÉDB2-O001,Francés,Édito Méthode de francais guide pédagogique,Guia de maestro,B2,,1
+FRLAA1/ A2-O001,Francés,Latitudes 1 Métode de francais,Libro de alumno,A1/ A2,,1
+FRLAA1/ A2-C001,Francés,Latitudes 1 Métode de francais Guide Pédagogique,Guia de maestro,A1/ A2,1,
+FRLAA1/ A2-C002,Francés,Latitudes 1 Métode de francais Guide Pédagogique,Guia de maestro,A1/ A2,1,
+FRALB1-O001,Francés,Alez et Zoé et compagmie,Libro actividades,B1,,1
+FRALB1-O001,Francés,Alex et Zoé Méthode de Francais ,Guia de maestro,B1,,1
+FRALB1-O002,Francés,Alex et Zoé Méthode de Francais ,Libro del alumno,B1,,1
+FRALA2-O003,Francés,Alex et Zoé Méthode de Francais ,Guia de maestro,A2,,1
+FRALA2-O004,Francés,Alex et Zoé Méthode de Francais ,Libro de alumno,A2,,1
+FRALA2-O001,Francés,Alex et Zoé Cahier D´Activiutes,libro actividades,A2,,1
+FRALA2-O001,Francés,Alex et zoé  Cahier de lecture,Libro lectura,A2,,1
+FRVEB2-O001,Francés,Version originale Cahier d´exercices,Libro de actividades,B2,,1
+FRVEB2-C001,Francés,Version originale Livre de l´éléve,Libro de alumno,B2,1,1
+FRVEB2-C001,Francés,Version originale Guide pédagogique,Guia de maestro,B2,1,
+FRVEB2-C002,Francés,Version originale Guide pédagogique,Guia de maestro,B2,1,
+FRVEB1-C003,Francés,Version originale Guide pédagogique,Guia de maestro,B1,1,
+FRVEB1-C004,Francés,Version originale Guide pédagogique,Guia de maestro,B1,1,
+FRVEA2-O001,Francés,Version originale Méthode de francais,Evaluacion,A2,,1
+FRVEA2-C001,Francés,Version originale Cahier d´exercices ,Libro de actividades,A2,1,
+FRVEA2-O002,Francés,Version originale Cahier d´exercices ,Libro de actividades,A2,,1
+FRVEA2-C001,Francés,Version orginale Livre de l´éléve ,Libro de alumno,A2,1,
+FRVEA2-O002,Francés,Version orginale Livre de l´éléve ,Libro de alumno,A2,,1
+FRVEA2-C005,Francés,Version originale Guide pédagogique,Guia de maestro,A2,1,
+FRVEA2-C006,Francés,Version originale Guide pédagogique,Guia de maestro,A2,1,
+FRVEA1-O001,Francés,Version originale Methode de francais,Evaluacion,A1,,1
+FRVEA1-C001,Francés,Version originale Guide pédagogique ,Guia de maestro,A1,1,
+FRVEA1-C002,Francés,Version originale Livre de L´éléve,Libro de alumno,A1,1,
+FRVEA1-C003,Francés,Version originale Livre de L´éléve,Libro de alumno,A1,1,
+FRFRXX-C001,Francés,French Grammar Drills,Grammar Skills,XX,1,
+FRCOA1-C001,Francés,Cours de Langue et de Civilisation Francaises,Lenguaje,A1,1,
+FRVEA2-C001,Francés,Version originale A2 Méthode de francais (livre de l`èléve),Actividades 2.0,A2,1,
+FRVEA2-C001,Francés,Version Originale A2 Méthode de fraçais (Cahier d´exercices),Activités en ligne + Cd,A2,1,
+FRBEXX-C001,Francés,Bescherelle ,Libro de verbos,XX,1,
+ITPRA1/A2-C001,Italiano,Progetto italiano nuevo 1,Guia profesor ,A1/A2,1,
+ITPRA1/A2-O002,Italiano,Progetto italiano nuevo 1,Guia profesor ,A1/A2,,1
+ITPRA1/A2-O003,Italiano,Progetto italiano nuevo 1,Guia profesor ,A1/A2,,1
+ITPRA1/A2-O004,Italiano,Progetto italiano nuevo 1,Guia profesor ,A1/A2,,1
+ITPRA1/A2-O005,Italiano,Progetto italiano nuevo 1,Libro de estudiante,A1/A2,,1
+ITPRA1/A2-O006,Italiano,Progetto italiano nuevo 1,Libro de estudiante,A1/A2,,1
+ITPRA1/A2-O007,Italiano,Progetto italiano nuevo 1,Libro de estudiante,A1/A2,,1
+ITPRA1/A2-O008,Italiano,Progetto italiano nuevo 1,Libro de ejercicios,A1/A2,,1
+ITPRA1/A2-O009,Italiano,Progetto italiano nuevo 1,Libro de ejercicios,A1/A2,,1
+ITPRA1/A2-C001,Italiano,Progetto Italiano nuovo1,Libro de ejercicios,A1/A2,1,
+ITPRA1/A2-C002,Italiano,Progetto Italiano nuovo1,Libro de ejercicios,A1/A2,1,
+ITPRB1/B2-O001,Italiano,Progetto Italiano nuovo 2,Libro de ejercicios,B1/B2,,1
+ITPRB1/B2-O001,Italiano,Progetto italiano nuevo 2,Guia profesor ,B1/B2,,1
+ITPRB1/B2-C002,Italiano,Progetto italiano nuevo 2,Guia profesor ,B1/B2,1,
+ITPRB2/C1-O001,Italiano,Progetto italiano nuevo 3,Guia profesor ,B2/C1,,1
+ITPRB2/C1-O002,Italiano,Progetto italiano nuevo 3,Libro de estudiante,B2/C1,,1
+ITPRB2/C1-O003,Italiano,Progetto italiano nuevo 3,Libro de ejercicios,B2/C1,,1
+ITPRB2/C1-O004,Italiano,Progetto italiano nuevo 3,Libro de ejercicios,B2/C1,,1
+ITSAXX-O001,Italiano,Sapari d' italia. Lingua e civilia le canzoni,,XX,,1
+ITSAXX-O001,Italiano,Sapari d' italia. Lingua e civilia la gastronomia,,XX,,1
+ITSAXX-O001,Italiano,Sapari d' italia. Lingua e civilia 10 capolavori,,XX,,1
+INTHA2-O001,Inglés,The Big Picture workbook nueva edicion,workbook,A2,,1 libro
+INTHA2-O001,Inglés,The Big Picture nueva edicion version Split Y 1 normal,student book / workbook,A2,,3 paquetes
+INTHA2-O001,Inglés,The Big Picture edicion pasada,Student book / workbook,A2,,3 paquete
+INTHA2-O002,Inglés,The Big Picture edicion pasada,Teacher´s Book,A2,,1 libro
+INTHB1-O003,Inglés,The Big Picture edicion pasada,Student book / workbook,B1,,5 paquetes
+INTHB1-O001,Inglés,The Big Picture nueva edicion normal,student book / workbook,B1,,1 paquete
+INTHB1-O001,Inglés,The Big Picture nueva edicion ,student book / workbook,B1,,2 paquetes
+INTHB1-O001,Inglés,The Big Picture edicion pasada ,workbook,B1,,1 libro
+INTHB1+-O002,Inglés,The Big Picture nueva edicion ,workbook,B1+,,2 libros
+INTHB1+-O001,Inglés,The Big Picture nueva edicion version Split,student book / workbook,B1+,,1 paquete
+INTHB1+-O004,Inglés,The Big Picture edicion pasada,student book / workbook,B1+,,3 paquetes
+INTHB1+-O001,Inglés,The Big Picture edicion pasada edicion Split,student book / workbook,B1+,,2 paquete
+INTHB1+-O001,Inglés,The Big Picture edicion pasada eversion Split ,workbook,B1+,,1 libro
+INTHB2-O001,Inglés,The Pig Picture edicion pasada version Split,student book / workbook,B2,,2 paquete
+INTHB2-O001,Inglés,The Big Picture edicion pasada normal,student book / workbook,B2,,1 paquete
+INTHB2-O001,Inglés,The Big Picture edicion pasada version Split (b),Unidad 7 a 12,B2,,1 libro
+INTHB2-O001,Inglés,The Big Picture edicion pasada version , workbook,B2,,1 libro
+INTHC1-O001,Inglés,The Big Picture edicion pasada version Split,student book / workbook,C1,,1 paquete
+INTHC1-O002,Inglés,The Big Picture edicion pasada version , workbook,C1,,2 libros
+INOXB2/C1-O001,Inglés,OXFORD Business English (EXPRESS SERIES),English for Customer Care,B2/C1,,1 copia 2 original
+INOXB2/C1-O002,Inglés,OXFORD Business English (EXPRESS SERIES),English for Logistics,B2/C1,,1
+INALB2/C1-O002,Inglés,Al dia (Curso de español para los negocios),Libro del alumno,B2/C1,,1
+INTIA2-O001,Inglés,Tippy Toes ,Libro de actividades,A2,,1
+INTIA2-O002,Inglés,Tippy Toes ,Libro del estudiante ,A2,,1
+INTIB1-O003,Inglés,Tippy Toes ,Libro del estudiante ,B1,,1
+INTIB1-O004,Inglés,Tippy Toes ,Libro del estudiante ,B1,,1
+INTIB1-O005,Inglés,Tippy Toes ,Libro de actividades,B1,,1
+INTIB1-O006,Inglés,Tippy Toes ,Libro de actividades,B1,,1
+INWOXX-O001,Inglés,Working in English ,libro de estudio personal (copias),XX,,1
+INENB2/C1-O001,Inglés,Englih for Business Studies,Libro del estudiante (copias),B2/C1,,1
+INBUB2/C1-O001,Inglés,Bulats,Informacion para los candidatos (copias),B2/C1,,1
+INNEA2-O001,Inglés,New American Framework ,Libro de trabajo,A2,,1
+INNEA2-O002,Inglés,New American Framework ,Libro de trabajo,A2,,1
+INNEA2-O003,Inglés,New American Framework ,Libro del estudiante,A2,,1
+INNEA2-O004,Inglés,New American Framework ,Libro del estudiante,A2,,1
+INNEA2-O005,Inglés,New American Framework ,Libro del estudiante,A2,,1
+INNEB1-O006,Inglés,New American Framework ,Libro de trabajo,B1,,1
+INNEXX-O007,Inglés,New American Framework ,Libro de estudio y trabajo,XX,,1
+ININB2/C1-O001,Inglés,Intelligent Business,libro de texto,B2/C1,,1
+ININB2/C1-O002,Inglés,Intelligent Business,libro de trabajo,B2/C1,,1
+INENB2/C1-O001,Inglés,Engineering 1,Personal,B2/C1,,1
+INTHB2/C1-O001,Inglés,The heinemann elt (TOEFL),Preparacion/ libro texto,B2/C1,,1
+INTHB2/C1-O001,Inglés,The official guide to the TOEFL ,Guia  ,B2/C1,,1
+INVIC1-O001,Inglés,Vitamina C,Libro de texto,C1,,1
+INENXX-O001,Inglés,English in viaggio ,Personal,XX,,1
+INOIB1  -O001,Inglés,Oil and gas 2,Teacher´s Book,B1  ,,1
+INOIB1-O002,Inglés,Oil and gas 2,Student´s book,B1,,1
+INOIA2-O001,Inglés,Oil and gas 1,Teacher´s Book,A2,,1
+INOIA2-O002,Inglés,Oil and gas 1,Student´s book,A2,,1
+INNUA2/B1-O001,Inglés,Nursing 1,Teacher´s Book,A2/B1,,1
+INNUA2/B1-O002,Inglés,Nursing 1,Student´s book,A2/B1,,1
+ININXX-O001,Inglés,Information Technology,GEN,XX,,1
+INENB1-C002,Inglés,Engineering 1,Student´s book,B1,1,
+INENB1-O003,Inglés,Engineering 1,Teacher´s Book,B1,,1
+INENB1-O004,Inglés,Engineering 1,Teacher´s Book,B1,,1
+INMEB2-O001,Inglés,Medicine 1,Student´s book,B2,,1
+INMAB2-O001,Inglés,Marketing and advertising,Student´s book,B2,,1
+INENB1/B2-O001,Inglés,English for emails,Teacher´s Book,B1/B2,,1
+INENB1/B2-O002,Inglés,English for emails,Teacher´s Book,B1/B2,,1
+INENB1-C1-O001,Inglés,English for cutomer care,Teacher´s Book,B1-C1,,1
+INENB1-C1-O001,Inglés,English for sales and purchasing,Teacher´s Book,B1-C1,,1
+INENB1/B2-O001,Inglés,English for presentations,Teacher´s Book,B1/B2,,1
+INENB1-C1-O001,Inglés,English for meetings,Teacher´s Book,B1-C1,,1
+INENB1/B2-O001,Inglés,English for negotiating,Teacher´s Book,B1/B2,,1
+INENB1/B2-O002,Inglés,English for negotiating,Teacher´s Book,B1/B2,,1
+INENB1/B2-O001,Inglés,English for logistics,Teacher´s Book,B1/B2,,1
+INENB1-C1-O001,Inglés,English for the pharmaceutical Industry,Teacher´s Book,B1-C1,,1
+ININA2-C003,Inglés,Intelligent Business,Teacher´s Book,A2,1,
+ININB1-C004,Inglés,Intelligent Business,Teacher´s Book,B1,1,
+ININB1-O005,Inglés,Intelligent Business,Coursebook,B1,,1
+ININB1-O006,Inglés,Intelligent Business,Skills Book,B1,,1
+ININB1-O007,Inglés,Intelligent Business,Video Resource Book,B1,,1
+ININB1-O008,Inglés,Intelligent Business,Workbook,B1,,1
+ININB2-O009,Inglés,Intelligent Business,Skills Book,B2,,1
+INBUA1/A2-O001,Inglés,Business Result,Teacher´s Book,A1/A2,,1
+INWOXX-O002,Inglés,Working in English ,libro de estudio personal (copias),XX,,1
+INAMB2-O001,Inglés,American The Big Picture,Teacher´s Book,B2,,1
+INAMB2-O002,Inglés,American The Big Picture,Teacher´s Book,B2,,1
+INTHB2-O001,Inglés,The Big Picture,Teacher´s Book,B2,,1
+INTHB2-O002,Inglés,The Big Picture,Teacher´s Book,B2,,1
+INTHB2-O003,Inglés,The Big Picture,Teacher´s Book,B2,,1
+INTHB2-O004,Inglés,The Big Picture,Teacher´s Book,B2,,1
+INAMB1+-O003,Inglés,American The Big Picture,Teacher´s Book,B1+,,1
+INAMB1+-O004,Inglés,American The Big Picture,Teacher´s Book,B1+,,1
+INAMB1+-O005,Inglés,American The Big Picture,Teacher´s Book,B1+,,1
+INAMB1+-O006,Inglés,American The Big Picture,Teacher´s Book,B1+,,1
+INTHB1-O005,Inglés,The Big Picture,Teacher´s Book,B1,,1
+INAMB1-O007,Inglés,American The Big Picture,Teacher´s Book,B1,,1
+INAMB1-O008,Inglés,American The Big Picture,Teacher´s Book,B1,,1
+INAMB1-O009,Inglés,American The Big Picture,Teacher´s Book,B1,,1
+INAMB1-O010,Inglés,American The Big Picture,Teacher´s Book,B1,,1
+INAMA2-O011,Inglés,American The Big Picture,Teacher´s Book,A2,,1
+INAMA2-O012,Inglés,American The Big Picture,Teacher´s Book,A2,,1
+INTHA1    -O006,Inglés,The Big Picture,Teacher´s Book,A1    ,,1
+INAMA1-O013,Inglés,American The Big Picture,Teacher´s Book,A1,,1
+INAMA1-O014,Inglés,American The Big Picture,Teacher´s Book,A1,,1
+INAMA1-O015,Inglés,American The Big Picture,Teacher´s Book,A1,,1
+INAMA1-O016,Inglés,American The Big Picture,Teacher´s Book,A1,,1
+INAMA1-O017,Inglés,American The Big Picture,Teacher´s Book,A1,,1
+INCAA1-C001,Inglés,Can Do 1,Teacher´s Book,A1,1,
+INCAA1-O002,Inglés,Can Do 1,Teacher´s Book,A1,,1
+INCAA1-C001,Inglés,Can Do 2,Teacher´s Book,A1,1,
+INCAA1-O002,Inglés,Can Do 2,Teacher´s Book,A1,,1
+INCAA1-O003,Inglés,Can Do 2,Student´s book,A1,,1
+INCAA1-O004,Inglés,Can Do 2,Practice book,A1,,1
+INCAA2-C001,Inglés,Can Do 3,Teacher´s Book,A2,1,
+INCAA2-O002,Inglés,Can Do 3,Teacher´s Book,A2,,1
+INCAA2-C001,Inglés,Can Do 4,Teacher´s Book,A2,1,
+INCAA2-O002,Inglés,Can Do 4,Teacher´s Book,A2,,1
+INTIA1-O001,Inglés,Tippy Toes 1,Teacher´s Guide,A1,,1
+INTIA1-O002,Inglés,Tippy Toes 1,Activity Book,A1,,1
+INTHA1-O001,Inglés,Thumbs Up!,Teacher´s Guide Unity 1-4,A1,,1
+INTHA1-O002,Inglés,Thumbs Up!,Teacher´s Guide Unity 5-8,A1,,1
+INTHA1-O003,Inglés,Thumbs Up!,Practice book,A1,,1
+INTHA1-O004,Inglés,Thumbs Up!,Practice Test Book,A1,,1
+INMYA1-O001,Inglés,My first letter and sounds,GEN,A1,,1
+INBUB2+-O001,Inglés,Bussiness Benchmark,Teacher´s Resource Book,B2+,,1
+INESXX-O001,Inglés,Essential Bulats,GEN,XX,,1
+INTOB1+-O001,Inglés,TOEFL ,Practice Test   ,B1+,,1
+INTOB1+-O002,Inglés,TOEFL ,Practice Test   ,B1+,,1
+INTOB1+-O003,Inglés,TOEFL ,Practice Test   ,B1+,,1
+INTHB1+-C001,Inglés,The Oficial Guude to the TOEFL,Preparación,B1+,1,
+INTHB1+-O002,Inglés,The Oficial Guude to the TOEFL,Preparación,B1+,,1
+INTOB1+-O001,Inglés,TOEFL Test Prep Planner,Preparación,B1+,,1
+INESB1+-C001,Inglés,Essential Words for the TOEFL,Preparación,B1+,1,
+INMAXX-C001,Inglés,Mathematical Conventions,GEN,XX,1,
+ININXX-C001,Inglés,Introducing the Revised General Test,GEN,XX,1,
+INMAXX-C001,Inglés,Math Review Chapter 1,GEN,XX,1,
+INMAXX-C001,Inglés,Mathematical Conventions Large Print,GEN,XX,1,
+INMAXX-C001,Inglés,Math Review Chapter 2,GEN,XX,1,
+INGEXX-C001,Inglés,Get the power of confidence,GEN,XX,1,
+INPRXX-C001,Inglés,Practice General Test #3,Section 1 and 2,XX,1,
+INPRXX-C002,Inglés,Practice General Test #3,Analytical Writing Sample Essays,XX,1,
+INPRXX-C003,Inglés,Practice General Test #3,Section 3 and 4,XX,1,
+INPRXX-C004,Inglés,Practice General Test #3,Section 5 and 6,XX,1,
+INPRXX-C005,Inglés,Practice General Test #3,Answer Key Sections 3-6,XX,1,
+ININXX-C001,Inglés,Introduction to the Quantitative Reasoning,GEN,XX,1,
+INGRXX-C001,Inglés,GRE revised General Test,Practice Book,XX,1,
+ININXX-C001,Inglés,Introduction to the Verbal Reasoning Measure,GEN,XX,1,
+INMAXX-C001,Inglés,Math Review Chapter 3 Large Print,GEN,XX,1,
+INOVXX-C001,Inglés,Overview of the Analytical Wrinting Section,GEN,XX,1,
+INTAB2-O001,Inglés,Target Cambridge english: First,Teacher´s Book,B2,,1
+INTAB2-O002,Inglés,Target Cambridge english: First,Student´s book,B2,,1
+INTAB2-O003,Inglés,Target Cambridge english: First,Workbook,B2,,1
+INRIC1-O001,Inglés,Richmond practice test: Advance,Student´s book,C1,,1
+INACA1+-O001,Inglés,Achievers,Student´s book,A1+,,1
+INCOA2-O001,Inglés,Cool Kids 6,Workbook,A2,,1
+INCOA2-O002,Inglés,Cool Kids 6,Workbook,A2,,1
+INCOA2-O003,Inglés,Cool Kids 6,Workbook,A2,,1
+INCOA2-O004,Inglés,Cool Kids 6,Workbook,A2,,1
+INCOA2-O005,Inglés,Cool Kids 6,Teacher´s Guide,A2,,1
+INCOA2-O006,Inglés,Cool Kids 6,Teacher´s Guide,A2,,1
+INCOA2-O007,Inglés,Cool Kids 6,Flashcards,A2,,1
+INCOA2-O008,Inglés,Cool Kids 6,Flashcards,A2,,1
+INCOA2-O009,Inglés,Cool Kids 6,Cool Reading,A2,,1
+INCOA2-O010,Inglés,Cool Kids 6,Cool Reading,A2,,1
+INCOA2-O001,Inglés,Cool Kids 5,Teacher´s Guide,A2,,1
+INCOA2-O002,Inglés,Cool Kids 5,Teacher´s Guide,A2,,1
+INCOA2-O003,Inglés,Cool Kids 5,Flashcards,A2,,1
+INCOA2-O004,Inglés,Cool Kids 5,Flashcards,A2,,1
+INCOA2-O005,Inglés,Cool Kids 5,Cool Reading,A2,,1
+INCOA2-O006,Inglés,Cool Kids 5,Cool Reading,A2,,1
+INCOA2-O001,Inglés,Cool Kids 4,Teacher´s Guide,A2,,1
+INCOA2-O002,Inglés,Cool Kids 4,Flashcards,A2,,1
+INCOA2-O003,Inglés,Cool Kids 4,Workbook,A2,,1
+INCOA2-O004,Inglés,Cool Kids 4,Workbook,A2,,1
+INCOA2-O005,Inglés,Cool Kids 4,Cool Reading,A2,,1
+INCOA1-O001,Inglés,Cool Kids 3,Teacher´s Guide,A1,,1
+INCOA1-O002,Inglés,Cool Kids 3,Flashcards,A1,,1
+INCOA1-O003,Inglés,Cool Kids 3,Flashcards,A1,,1
+INCOA1-O004,Inglés,Cool Kids 3,Workbook,A1,,1
+INCOA1-O005,Inglés,Cool Kids 3,Workbook,A1,,1
+INCOA1-O006,Inglés,Cool Kids 3,Cool Reading,A1,,1
+INCOA1-O001,Inglés,Cool Kids 2,Flashcards,A1,,1
+INCOA1-O002,Inglés,Cool Kids 2,Workbook,A1,,1
+INCOA1-O003,Inglés,Cool Kids 2,Cool Reading,A1,,1
+INCOA1-O001,Inglés,Cool Kids 1,Teacher´s Guide,A1,,1
+INCOA1-O002,Inglés,Cool Kids 1,Teacher´s Guide,A1,,1
+INCOA1-O003,Inglés,Cool Kids 1,Flashcards,A1,,1
+INCOA1-O004,Inglés,Cool Kids 1,Flashcards,A1,,1
+INCOA1-O005,Inglés,Cool Kids 1,Cool Reading,A1,,1
+INCOA1-O006,Inglés,Cool Kids 1,Workbook,A1,,1
+JAMIN4-C001,Japonés,Minna no Nihongo II (Edicion pasada),Profesor,N4,1,
+JAMIN4-C002,Japonés,Minna no Nihongo II (Edicion pasada),Libro de estudiante,N4,1,
+JAMIN4-C003,Japonés,Minna no Nihongo II (Edicion pasada),Traduccion y notas gramaticales,N4,1,
+JAMIN4-O004,Japonés,Minna no Nihongo II (Edicion pasada),Traduccion y notas gramaticales,N4,,1
+JACHA2/B1-C001,Japonés,Chukyu E Ikou (CD),workbook,A2/B1,1,
+JACHA2/B1-C002,Japonés,Chukyu E Ikou (CD),workbook,A2/B1,1,
+JACHA2/B1-O003,Japonés,Chukyu E Ikou (CD),workbook,A2/B1,,1
+JACHN4-C001,Japonés,Chukyu Kara Manabu Nihogo,Textbook,N4,1,
+JACHN4-O002,Japonés,Chukyu Kara Manabu Nihogo,Textbook,N4,,1
+JAMIN4-O001,Japonés,Minna No Nihongo II   ,Profesor,N4,,1
+JAMIN4-O002,Japonés,Minna No Nihongo II   ,Alumno,N4,,1
+JAMIN4-O003,Japonés,Minna No Nihongo II   ,CD ,N4,,1
+JAANN4-O001,Japonés,An integrared course in elemntary japanese,Answer key,N4,,1
+JAGEN4-C001,Japonés,Genki II,Workbook,N4,1,
+JAGEN4-O002,Japonés,Genki II,Workbook,N4,,1
+JAGEN4-C003,Japonés,Genki II,Profesor,N4,1,
+JAGEN4-O004,Japonés,Genki II,Profesor,N4,,1
+JAGEN5/N4-C001,Japonés,Genki Teacher´s manual,Profesor,N5/N4,1,
+JAGEN5/N4-O002,Japonés,Genki Teacher´s manual,Profesor,N5/N4,,1
+JAGEN4-O001,Japonés,Genki Student´s CD,Libro de estudiante,N4,,1
+JAGEN4-C001,Japonés,Genki II 2da Edición,Textbook,N4,1,
+JAGEN4-O002,Japonés,Genki II 2da Edición,Textbook,N4,,1
+JAGEN4-O003,Japonés,Genki II 2da Edición,workbook,N4,,1
+JAPAXX-C001,Japonés,Para consulta,Profesor,XX,1,
+JAPAXX-C002,Japonés,Para consulta,Profesor,XX,1,
+JAPAXX-C003,Japonés,Para consulta,Profesor,XX,1,
+JAPAXX-C004,Japonés,Para consulta,Profesor,XX,1,
+JAPAXX-C005,Japonés,Para consulta,Profesor,XX,1,
+JAPAXX-C006,Japonés,Para consulta,Profesor,XX,1,
+JAPAXX-C007,Japonés,Para consulta,Profesor,XX,1,
+JAELXX-C001,Japonés,El silabario japonés,Profesor,XX,1,
+JAELXX-C002,Japonés,El silabario japonés,Profesor,XX,1,
+JAPAXX-C008,Japonés,Para consulta,Profesor,XX,1,
+JAELXX-C001,Japonés,El silabario japonés (libro completo),Profesor y alumno,XX,1,
+JAGEN5-C001,Japonés,Genki I ,Answerkey,N5,1,
+JAGEN5-C002,Japonés,Genki I ,Answerkey,N5,1,
+JAMIN5-C001,Japonés,Minna No Nihogo I Tomo 1,Maestro,N5,1,
+JAMIN5-O002,Japonés,Minna No Nihogo I Tomo 1,Maestro,N5,,1
+JAMIXX-C001,Japonés,Minna No Nihogo I Manual,Maestro,XX,1,
+JAMIN5-C001,Japonés,Minna No Nihogo I (Edición pasada),Traduccion y notas gramaticales,N5,1,
+JAMIN5-C002,Japonés,Minna No Nihogo I (Edición pasada),Traduccion y notas gramaticales,N5,1,
+JAMIN5-O003,Japonés,Minna No Nihogo I (Edición pasada),Traduccion y notas gramaticales,N5,,1
+JAMIN5-C001,Japonés,Minna No Nihogo I,Gramatica y ejercicios,N5,1,
+JANIN5-O001,Japonés,Nihongo so-matome,Preparacion para examen Kanji,N5,,1
+JAMIN5-C001,Japonés,Minna No Nihongo I,Traduccion y notas gramaticales,N5,1,
+JAMIN5-O002,Japonés,Minna No Nihongo I,Traduccion y notas gramaticales,N5,,1
+JAMIN5-O003,Japonés,Minna No Nihongo I,Libro de estudiante,N5,,1
+JAMIN5-O004,Japonés,Minna No Nihongo I,Libro de estudiante,N5,,1
+JAGEN5-O001,Japonés,Genki I,Workbook,N5,,1
+JAGEN5-O002,Japonés,Genki I,Textbook,N5,,1
+JAGEN5-O003,Japonés,Genki I,Textbook,N5,,1
+JAGEN5-O001,Japonés,Genki I CD,Libro de estudiante,N5,,1
+JAGEN5-C001,Japonés,Genki I (Second edition),Workbook,N5,1,
+JAGEN5-C002,Japonés,Genki I (Second edition),Workbook,N5,1,
+JAGEN5-O003,Japonés,Genki I (Second edition),Workbook,N5,,1
+JAGEN5-C001,Japonés,Genki I (Second edition) + CD,Textbook,N5,1,
+JAGEN5-C002,Japonés,Genki I (Second edition) + CD,Textbook,N5,1,
+JAGEN5-C003,Japonés,Genki I (Second edition) + CD,Textbook,N5,1,
+JAGEN5-O004,Japonés,Genki I (Second edition) + CD,Textbook,N5,,1
+POBEXX-C001,Portugués,Ben-vindo!,Guia profesor ,XX,1,
+POBEXX-C002,Portugués,Ben-vindo!,Guia profesor ,XX,1,
+POBEXX-O003,Portugués,Ben-vindo!,Guia profesor ,XX,,1
+POBEXX-C004,Portugués,Ben-vindo!,Libro de ejercios ,XX,1,
+POBEXX-C005,Portugués,Ben-vindo!,Libro de ejercios ,XX,1,
+POBEXX-C006,Portugués,Ben-vindo!,Libro de ejercios ,XX,1,
+POBEXX-C007,Portugués,Ben-vindo!,Libro de ejercios ,XX,1,
+POBEXX-C008,Portugués,Ben-vindo!,Libro de estudiante,XX,1,
+POBEXX-C009,Portugués,Ben-vindo!,Libro de estudiante,XX,1,
+POBEXX-O010,Portugués,Ben-vindo!,Libro de estudiante,XX,,1
+POBEXX-O011,Portugués,Ben-vindo!,Libro de estudiante,XX,,1
+CHCHXX-C001,Chino,Chino interactivo (Escritutra),Libro de estudiante,XX,1,
+CHCHXX-O002,Chino,Chino interactivo (Escritutra),Libro de estudiante,XX,,1
+CHCHXX-C001,Chino,Chino interactivo (Texto III),Libro de estudiante,XX,1,
+CHCHXX-C002,Chino,Chino interactivo (Texto III),Libro de estudiante,XX,1,
+CHCHXX-O003,Chino,Chino interactivo (Texto III),Libro de estudiante,XX,,1
+CHCHXX-O001,Chino,Chino interactivo (CDs),Maestro,XX,,1
+CHCHXX-O002,Chino,Chino interactivo (CDs),Maestro,XX,,1
+CHCHXX-O003,Chino,Chino interactivo (CDs),Maestro,XX,,1
+CHCHXX-O004,Chino,Chino interactivo (CDs),Maestro,XX,,1
+CHCHXX-O005,Chino,Chino interactivo (CDs),Maestro,XX,,1
+CHCHXX-O006,Chino,Chino interactivo (CDs),Maestro,XX,,1
+CHCHXX-O007,Chino,Chino interactivo (CDs),Maestro,XX,,1
+CHCHXX-O008,Chino,Chino interactivo (CDs),Maestro,XX,,1
+CHCHXX-C001,Chino,Chino interactivo (Texto I),Libro de estudiante,XX,1,
+CHCHXX-O001,Chino,Chino interactivo (Texto II),Libro de estudiante,XX,,1
+CHCHXX-O001,Chino,Chino interactivo (Cuestionario examenes HSK y vocabulario),Maestro,XX,,1
+CHCHXX-O001,Chino,Chino interactivo (Frases idiomaticas y proverbios),Libro de estudiante,XX,,1
+CHCHXX-O001,Chino,Chino interactivo (Refranes alegoricos compuestos y alusiones),Libro de estudiante,XX,,1
+CHCHXX-O001,Chino,Chino interactivo (Poemas de la dinastia Tang y poemas de la dianstia Song),Libro de estudiante,XX,,1
+CHCHXX-C001,Chino,Chinese with Lulu and Maomao (CD),Maestro,XX,1,
+CHCHXX-O002,Chino,Chinese with Lulu and Maomao (CD),Maestro,XX,,1
+CHCHA1-C001,Chino,Chinese Monster Magic (Teacher guide),Maestro,A1,1,
+CHCHA1-C002,Chino,Chinese Monster Magic (Teacher guide),Maestro,A1,1,
+CHCHA1-O003,Chino,Chinese Monster Magic (Teacher guide),Maestro,A1,,1
+CHCHA1-C001,Chino,Chinese Monster Magic (Student Workbook),Libro de estudiante,A1,1,
+CHCHA1-O002,Chino,Chinese Monster Magic (Student Workbook),Libro de estudiante,A1,,1
+CHCHA1-O001,Chino,Chinese Monster Magic (Learning portafolio),Libro de estudiante,A1,,1
+CHLEXX-C001,Chino,Learn chinese with me (Teacher´s guide I),Maestro,XX,1,
+CHLEXX-O002,Chino,Learn chinese with me (Teacher´s guide I),Maestro,XX,,1
+CHLEXX-O001,Chino,Learn chinese with me (Student´s book I),Libro de estudiante,XX,,1
+CHLEXX-O002,Chino,Learn chinese with me (Student´s book I),Libro de estudiante,XX,,1
+CHLEXX-O001,Chino,Learn chinese with me (Workbook I),Libro de estudiante,XX,,1
+CHLEXX-O002,Chino,Learn chinese with me (Workbook I),Libro de estudiante,XX,,1
+CHLEXX-O001,Chino,Learn chinese with me (Student´s book II),Libro de estudiante,XX,,1
+CHLEXX-O001,Chino,Learn chinese with me (Teacher´s guide II),Maestro,XX,,1
+CHLEXX-O001,Chino,Learn chinese with me (Workbook II),Libro de estudiante,XX,,1
+CHLEXX-O001,Chino,Learn chinese with me (Student´s book III),Libro de estudiante,XX,,1
+CHCUXX-C001,Chino,Cultura China,GEN,XX,1,
